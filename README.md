@@ -1,4 +1,3 @@
-[README.md](https://github.com/user-attachments/files/36705997/README.md)
 # Brave Discord Presence
 
 Show what you're browsing in Brave as Discord Rich Presence, with the site's name and icon.

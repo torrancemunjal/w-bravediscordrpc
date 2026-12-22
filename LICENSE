@@ -1,10 +1,10 @@
 PROPRIETARY SOFTWARE LICENSE AND END USER LICENSE AGREEMENT (EULA)
 ALL RIGHTS RESERVED
 
-Copyright (c) 2026 [Team Name]. All Rights Reserved.
+Copyright (c) 2026 torrancemunjal. All Rights Reserved.
 
 LEGAL NOTICE AND DISCLAIMER:
-THIS DOCUMENT IS A BINDING LEGAL AGREEMENT BETWEEN YOU ("USER" OR "LICENSEE") AND [YOUR NAME OR COMPANY NAME] ("LICENSOR"). BY DOWNLOADING, INSTALLING, ACCESSING, COPYING, OR OTHERWISE USING THIS APPLICATION, BROWSER EXTENSION, OR SOFTWARE ("SOFTWARE"), YOU ACKNOWLEDGE THAT YOU HAVE READ, UNDERSTOOD, AND AGREE TO BE BOUND BY ALL TERMS AND CONDITIONS OF THIS AGREEMENT. IF YOU DO NOT AGREE TO THESE TERMS, DO NOT DOWNLOAD, INSTALL, ACCESS, OR USE THE SOFTWARE.
+THIS DOCUMENT IS A BINDING LEGAL AGREEMENT BETWEEN YOU ("USER" OR "LICENSEE") AND TORRANCEMUNJAL ("LICENSOR"). BY DOWNLOADING, INSTALLING, ACCESSING, COPYING, OR OTHERWISE USING THIS APPLICATION, BROWSER EXTENSION, OR SOFTWARE ("SOFTWARE"), YOU ACKNOWLEDGE THAT YOU HAVE READ, UNDERSTOOD, AND AGREE TO BE BOUND BY ALL TERMS AND CONDITIONS OF THIS AGREEMENT. IF YOU DO NOT AGREE TO THESE TERMS, DO NOT DOWNLOAD, INSTALL, ACCESS, OR USE THE SOFTWARE.
 
 ================================================================================
 1. DEFINITIONS
@@ -49,7 +49,7 @@ You shall NOT, directly or indirectly, nor permit, assist, or authorize any thir
 6. DATA, PRIVACY, AND PERMISSIONS
 ================================================================================
 6.1 Browser and Device Permissions: To function properly, the Software may request specific browser or operating system permissions (such as storage, active tab access, or network requests). You agree to use the Software only with permissions you are authorized to grant.
-6.2 Privacy Policy: Any collection, storage, or processing of user data by the Software is governed by the Licensor's Privacy Policy, available at [Insert Privacy Policy URL or "within the Store listing"]. By using the Software, you consent to the data practices described therein.
+6.2 Privacy Policy: Any collection, storage, or processing of user data by the Software is governed by the Licensor's Privacy Policy, available at the Privacy section of the README.md file distributed with the Software. By using the Software, you consent to the data practices described therein.
 
 ================================================================================
 7. UPDATES, SUPPORT, AND MODIFICATIONS
@@ -69,3 +69,21 @@ You shall NOT, directly or indirectly, nor permit, assist, or authorize any thir
 9. DISCLAIMER OF WARRANTIES
 ================================================================================
 9.1 AS-IS BASIS: TO THE MAXIMUM EXTENT PERMITTED BY APPLICABLE LAW, THE SOFTWARE IS PROVIDED STRICTLY "AS IS" AND "AS AVAILABLE," WITH ALL FAULTS AND DEFECTS, AND WITHOUT WARRANTY OF ANY KIND.
+9.2 NO IMPLIED WARRANTIES: THE LICENSOR DISCLAIMS ALL WARRANTIES, EXPRESS, IMPLIED, OR STATUTORY, INCLUDING MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE, TITLE, AND NON-INFRINGEMENT.
+
+================================================================================
+10. LIMITATION OF LIABILITY
+================================================================================
+10.1 TO THE MAXIMUM EXTENT PERMITTED BY APPLICABLE LAW, THE LICENSOR SHALL NOT BE LIABLE FOR ANY INDIRECT, INCIDENTAL, SPECIAL, CONSEQUENTIAL, OR PUNITIVE DAMAGES, OR FOR ANY LOSS OF DATA, PROFITS, OR ACCOUNT ACCESS, ARISING FROM THE USE OF OR INABILITY TO USE THE SOFTWARE.
+
+================================================================================
+11. GOVERNING LAW
+================================================================================
+11.1 This Agreement is governed by the laws of the Licensor's country of residence, without regard to conflict-of-law rules, except where mandatory law provides otherwise.
+
+================================================================================
+12. GENERAL
+================================================================================
+12.1 Entire Agreement: This Agreement is the entire agreement between you and the Licensor regarding the Software.
+12.2 Severability: If any provision is unenforceable, the remaining provisions stay in full force.
+12.3 No Waiver: Failure to enforce any provision does not waive the right to enforce it later.
