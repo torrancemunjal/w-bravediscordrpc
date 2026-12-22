@@ -1,3 +1,5 @@
+My discord id is torrancebhaiiii you can contact me if you want to provide feedback or are facing any issue.This project is completely vibe and i made it for fun.
+
 # Brave Discord Presence
 
 Show what you're browsing in Brave as Discord Rich Presence, with the site's name and icon.
