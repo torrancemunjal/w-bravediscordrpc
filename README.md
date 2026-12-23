@@ -1,4 +1,4 @@
-My discord id is torrancebhaiiii you can contact me if you want to provide feedback or are facing any issue.This project is completely vibe and i made it for fun.
+My discord id is torrancebhaiiii you can contact me if you want to provide feedback or are facing any issue, I am open to feedback. This project is completely vibecoded and i made it for fun.
 
 # Brave Discord Presence
 
