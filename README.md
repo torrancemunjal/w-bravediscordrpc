@@ -2,70 +2,82 @@ My discord id is torrancebhaiiii you can contact me if you want to provide feedb
 
 # Brave Discord Presence
 
-Show what you're browsing in Brave as Discord Rich Presence, with the site's name and icon.
-A Manifest V3 extension talks to a small Node.js companion on your own PC.
+Show your current browsing activity in Discord using Rich Presence, complete with website names, icons and customizable activity cards.
+
+Built for Brave Browser with a lightweight Node.js companion.
 
 ## Features
 
-- Follows only the tab you're viewing, never a background tab playing audio
-- Instant updates on tab switches, within Discord's limit of about 5 per 20 seconds
-- Editable Browsing, Website and AFK cards, with live preview and image options
-- Elapsed timer for the whole session or per site
-- Privacy controls: blocklist, allowlist, private windows and title visibility
-- Light, Dark and Auto themes, plus the Legacy settings layout
-- Runs hidden in the background and reconnects when Discord restarts
+- Live browsing activity tracking.
+- Automatically follows your active tab.
+- Customizable Browsing, Website and AFK cards.
+- Live activity previews and image customization.
+- Session and per-website elapsed timers.
+- Privacy controls, including blocklists and allowlists.
+- Automatic AFK and idle detection.
+- Light, Dark and Auto themes.
+- Google profile picture integration.
+- Undo and Redo for settings changes.
+- Automatic Discord reconnection.
+- Runs quietly in the background.
 
 ## Requirements
 
-- Windows, Brave and the Discord **desktop** app
-- Internet access for the first install
+- Windows
+- Brave Browser
+- Discord Desktop
+- Internet connection for initial installation
 
-The installer downloads a portable Node.js if you don't have version 20 or newer.
+The installer automatically downloads portable Node.js if Node.js 20 or newer isn't installed.
 
-## Install
+## Installation
 
-1. Extract the zip to a folder you'll keep.
-2. Double-click `install.bat`. It installs dependencies, adds the companion to startup and starts it.
-3. Open `brave://extensions` and turn on **Developer mode**.
-4. Click **Load unpacked** and choose the `extension` folder (the installer copies its path).
+1. Extract the ZIP into a permanent folder.
+2. Run `install.bat`.
+3. Open `brave://extensions`.
+4. Enable **Developer mode**.
+5. Select **Load unpacked** and choose the `extension` folder.
 
-## Update
+The companion will be installed and configured automatically.
 
-1. Copy the new files over the old ones, keeping `companion\config.json`.
-2. Run `install.bat` again.
-3. Click the reload icon on the extension in `brave://extensions`.
+## Controls
 
-## Using it
+| Action | Shortcut |
+|---|---|
+| Pause / Resume | `Alt + Shift + P` |
+| Pause for 1 hour | `Alt + Shift + H` |
+| Undo settings | `Ctrl + Z` |
+| Redo settings | `Ctrl + Y` |
 
-| Action | How |
-| --- | --- |
-| Pause or resume sharing | `Alt+Shift+P` |
-| Pause for one hour | `Alt+Shift+H` |
-| Start the companion | `companion\start.portable.bat` |
-| Stop the companion | `companion\stop.portable.bat` |
+You can also start or stop the companion using:
 
-The toolbar badge shows **OFF** when sharing is off and **1H** during a one-hour pause.
+- `companion/start.portable.bat`
+- `companion/stop.portable.bat`
+
+## Updating
+
+1. Replace the old files with the new version.
+2. Keep your existing `companion/config.json`.
+3. Run `install.bat` again.
+4. Reload the extension from `brave://extensions`.
 
 ## Troubleshooting
 
-| Problem | Fix |
-| --- | --- |
-| Companion offline | Run `start.portable.bat`, then check `companion\companion.log`. |
-| Waiting for Discord | Open the Discord desktop app and allow activity sharing in its settings. |
-| Pairing mismatch | Remove the `token` line (and the comma before it) from `companion\config.json`, then restart. |
-| Port already in use | Set the same new port in `config.json` and in Settings, then restart. |
-
-## Uninstall
-
-1. Run `companion\stop.portable.bat`.
-2. Press `Win+R`, enter `shell:startup` and delete **Brave Discord Presence**.
-3. Remove the extension in Brave, then delete the folder.
+- **Companion offline:** Start the companion and check `companion/companion.log`.
+- **Discord not connecting:** Open Discord Desktop and enable activity sharing.
+- **Pairing issues:** Reset pairing using the provided reset script.
+- **Port conflicts:** Check that the companion and extension use the same port.
 
 ## Privacy
 
-The companion listens only on `127.0.0.1` (port `45721` by default) and accepts updates from the paired extension.
-Anyone who can see your Discord status can see what you share. Image links are fetched from the internet.
+The companion communicates locally through `127.0.0.1` and accepts updates from the paired extension.
 
-## Licence
+Your browsing activity is shared through your Discord status, so anyone who can view your activity may see the information you choose to share.
+
+## License
 
 See [LICENSE](LICENSE).
+
+---
+
+**Brave Discord Presence | Shirance Team**
